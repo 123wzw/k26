@@ -1,0 +1,25 @@
+{
+  "name": "ancient-text-timeline",
+  "version": "1.0.0",
+  "description": "Vue.js + D3.js timeline visualization for ancient Chinese text knowledge graph",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5",
+    "d3": "^7.8.5",
+    "@apollo/client": "^3.8.0",
+    "@vue/apollo-composable": "^4.0.0",
+    "graphql": "^16.8.0",
+    "graphql-tag": "^2.12.6",
+    "pinia": "^2.1.0",
+    "element-plus": "^2.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
